@@ -1,0 +1,45 @@
+{
+  "type": "object",
+  "properties": {
+    "category": {
+      "type": "string",
+      "enum": [
+        "Customer",
+        "New Prospect",
+        "Supplier",
+        "Vendor",
+        "Billing",
+        "Scheduling",
+        "Equipment",
+        "Marketing",
+        "Spam",
+        "Other"
+      ]
+    },
+    "priority": {
+      "type": "string",
+      "enum": ["High", "Medium", "Low"]
+    },
+    "response_required": {
+      "type": "boolean"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "recommended_action": {
+      "type": "string"
+    },
+    "suggested_reply": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "category",
+    "priority",
+    "response_required",
+    "summary",
+    "recommended_action",
+    "suggested_reply"
+  ],
+  "additionalProperties": false
+}
