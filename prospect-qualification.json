@@ -1,0 +1,57 @@
+{
+  "type": "object",
+  "properties": {
+    "qualification_score": {
+      "type": ["integer", "null"],
+      "description": "Score from 0 to 100, or null if insufficient information."
+    },
+    "priority": {
+      "type": "string",
+      "enum": ["High", "Medium", "Low"]
+    },
+    "service_requested": {
+      "type": "string"
+    },
+    "service_area_eligibility": {
+      "type": "string",
+      "enum": [
+        "Within Service Area",
+        "Outside Service Area",
+        "Requires Review"
+      ]
+    },
+    "customer_fit": {
+      "type": "string",
+      "enum": [
+        "Ideal",
+        "Good",
+        "Poor",
+        "Undetermined"
+      ]
+    },
+    "summary": {
+      "type": "string"
+    },
+    "recommended_action": {
+      "type": "string"
+    },
+    "suggested_reply": {
+      "type": "string"
+    },
+    "owner_approval_required": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "qualification_score",
+    "priority",
+    "service_requested",
+    "service_area_eligibility",
+    "customer_fit",
+    "summary",
+    "recommended_action",
+    "suggested_reply",
+    "owner_approval_required"
+  ],
+  "additionalProperties": false
+}
